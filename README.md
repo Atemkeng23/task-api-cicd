@@ -9,7 +9,7 @@ A small task API built with FastAPI. Every change goes through a CI pipeline bef
 
 ## Why this project
 
-I started out in QA automation, and I'm now moving into DevOps. This is the first project on that path. The app itself is kept simple on purpose: what I wanted to practice is everything around it. Each push runs the tests on two Python versions, and the test report is saved with the build.
+Implementation of a small Api App in context CI/CD: what I wanted to practice is everything around it. Each push runs the tests on two Python versions, and the test report is saved with the build.
 
 Coming from testing, writing the tests first (TDD) felt natural, so that's how I built it.
 
